@@ -1,6 +1,4 @@
-Recently, a [question](https://github.com/ramnathv/slidify/issues/180) was posted asking if it was possible to postpone execution of a script till a particular slide was reached. The context was that the user wanted to embed a [d3.js animation](http://bl.ocks.org/mbostock/raw/1256572/) in a slide. 
-
-I suggested using `iframes` and adding the following code to the slide
+Recently, a [question](https://github.com/ramnathv/slidify/issues/180) was posted asking if it was possible to postpone execution of a script till a particular slide was reached. The context was that the user wanted to embed a [d3.js animation](http://bl.ocks.org/mbostock/raw/1256572/) in a slide. I suggested using `iframes` and adding the following code to the slide
 
 ```html
 <iframe src="http://bl.ocks.org/mbostock/raw/1256572/"></iframe>
