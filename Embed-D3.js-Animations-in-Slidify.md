@@ -21,3 +21,5 @@ $('#myslide').on('slideleave', function(){
 });
 </script>
 ```
+
+Update (14/10/16): using bl.ocks.org no longer works for embedding d3 in slidify - see issue and solution [here](https://groups.google.com/forum/#!topic/d3-js/xBC30357zak)
